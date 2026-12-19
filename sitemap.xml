@@ -1,56 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://expressplumberberlin.com/about/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/basement-waterproofing-cost-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/basement-waterproofing/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/berlin-turnpike/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberberlin.com/basement-waterproofing-cost-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/basement-waterproofing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sump-backup-two-b9-2f741f9329.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/berlin-turnpike/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberberlin.com/blog/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/boiler-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/burst-pipe/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/clogged-sewer-line-repair-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/commercial-plumbing/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberberlin.com/boiler-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/boiler-x2-41512cd6ac.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/boiler-2-83b0a5cbb1.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/burst-pipe/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/burst-1-75b8facddb.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/clogged-sewer-line-repair-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/drain-x4-6690749bf2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/commercial-plumbing/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/commercial-3-dc9acd69c6.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/commercial-2-ff075eacf7.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberberlin.com/contact/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/drain-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/east-berlin/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/faucet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/garbage-disposal/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/how-to-repair-a-boiler-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/hydro-jetting/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberberlin.com/drain-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/drain-x3-79e4224016.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/drain-x1-d99b9b5fa2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/east-berlin/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/faucet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/repair-3-a593493c88.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/garbage-disposal/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/disposal-1-adaaebfac3.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/disposal-x1-4387cbabb0.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/how-to-repair-a-boiler-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/boiler-x2-41512cd6ac.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/hydro-jetting/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sewer-2-796c2b3036.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/hydro-1-3d32103b92.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberberlin.com/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/instant-hot-water-heater-installation-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/jet-cleaning-sewer-lines-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/kensington/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/kitchen-sink-garbage-disposal-plumbing-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/labor-to-install-water-heater-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/leak-detection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/leaking-faucet-repair-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/outside-faucet-repair-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/plumber-cromwell/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/plumber-middletown/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/plumber-new-britain/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/plumber-newington/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/plumber-southington/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/plumbing-installation/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberberlin.com/instant-hot-water-heater-installation-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/jet-cleaning-sewer-lines-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/hydro-2-d83cfc4b36.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/kensington/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/kitchen-sink-garbage-disposal-plumbing-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/disposal-3-2ff47781ea.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/labor-to-install-water-heater-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/leak-detection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/slab-2-882d010869.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/leaking-faucet-repair-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/faucet-3-514d44a26b.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/outside-faucet-repair-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/hose-1-6ce194e94e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/plumber-cromwell/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/plumber-middletown/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/leak-2-78af97d4ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/plumber-new-britain/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/plumber-newington/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/valve-x4-a6ef762632.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/plumber-southington/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/plumbing-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/shower-1-47b3f40a05.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberberlin.com/privacy/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/repiping/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberberlin.com/repiping/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/repair-1-d238073cfc.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberberlin.com/service-area/</loc><lastmod>2026-11-16</lastmod></url>
   <url><loc>https://expressplumberberlin.com/services/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/sewer-inspection/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/sewer-line-cleaning/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/sewer-line-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/sump-pump-battery-backup-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/sump-pump/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/tank-to-tankless-water-heater-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/tankless-water-heater/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberberlin.com/sewer-inspection/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/camera-x3-01ee4165ba.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/sewer-line-cleaning/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/camera-x2-ce11e2482f.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/drain-x4-6690749bf2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/sewer-line-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sewer-roots-b1-089a0402e3.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/trenchless-1-c93dbb569e.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/sump-pump-battery-backup-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sump-backup-two-b9-2f741f9329.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/sump-pump/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sump-1-1d863d2e76.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/sump-3-f04e869a9b.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/tank-to-tankless-water-heater-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/tankless-water-heater/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/tank-x1-fa39671652.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/tankless-metal-vent-b9-734308b1ad.webp</image:loc></image:image></url>
   <url><loc>https://expressplumberberlin.com/terms/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/toilet-overflowing-not-clogged-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/toilet-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/tub-faucet-leak-repair-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/underground-gutter-drain-cleaning-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/water-heater-installation/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/water-heater-pipe-replacement-berlin-ct/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/water-heater-repair/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/water-heater-replacement/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/water-line/</loc><lastmod>2026-11-16</lastmod></url>
-  <url><loc>https://expressplumberberlin.com/worthington-ridge/</loc><lastmod>2026-11-16</lastmod></url>
+  <url><loc>https://expressplumberberlin.com/toilet-overflowing-not-clogged-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/toilet-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/toilet-x1-97e3360761.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/toilet-2-22c8e77ec6.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/tub-faucet-leak-repair-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/repipe-1-8f976646e9.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/underground-gutter-drain-cleaning-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/drain-x4-6690749bf2.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/septic-x1-f8849b5c94.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/water-heater-installation/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/water-heater-pipe-replacement-berlin-ct/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/heater-3-cd4f93cb9c.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/water-heater-repair/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/heater-2-eea5ffc4d8.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/heater-anode-b1-20c697f9b2.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/water-heater-replacement/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/heater-4-97d28ed90e.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/heater-1-b2c38430e7.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/water-line/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/waterline-2-93d385aeaa.webp</image:loc></image:image><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/waterline-3-743cc80fca.webp</image:loc></image:image></url>
+  <url><loc>https://expressplumberberlin.com/worthington-ridge/</loc><lastmod>2026-12-19</lastmod><image:image><image:loc>https://expressplumberberlin.com/assets/images/editorial/repair-2-ffd3721147.webp</image:loc></image:image></url>
 </urlset>
